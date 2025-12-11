@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+parent
+child1
+child2
+*.exe
+*.out
+
+# Editor/temp
+*.swp
+*~
+.vscode/
+.DS_Store
+
+# Shared memory cleanup files (if any)
+*.txt
+
+# CMake build dir
+build/
